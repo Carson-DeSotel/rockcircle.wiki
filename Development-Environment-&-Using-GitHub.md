@@ -14,6 +14,19 @@ To install Flask, you can run the following command from a terminal (assuming yo
 pip install flask
 ``` 
 
+### Using Docker
+Docker is the primary deployment tool. By using Docker, we can limit the amount of packages needed to configure and install on your personal machine while also ensuring the project remains portable across different operating systems. 
+
+You can build the Docker image with the following command:
+```bash
+docker build -t rockcircle .
+```
+
+You can then run the Docker container with the following command:
+```bash
+docker run -dp 42069:42069 rockcircle
+``` 
+
 ## Using GitHub
 
 This GitHub project uses branch protection to minimize the possibility of messy merges. Please base all of your potential changes off of the ```develop``` branch. Make your own branches off of develop that follow the pattern of ```feature/my-feature-name-here```. By doing this, your changes can be merged back into ```develop``` which will be tested before being merged back into ```main``` for major releases. 
