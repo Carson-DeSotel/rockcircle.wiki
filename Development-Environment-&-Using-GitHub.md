@@ -6,7 +6,6 @@ This page highlights the installation of any needed software, the deployment of 
 
 ### Prerequisites:
 * [Python](https://www.python.org/downloads/)
-* Flask 
 * [Docker](https://docs.docker.com/get-docker/)
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
