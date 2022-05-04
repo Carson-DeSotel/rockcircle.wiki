@@ -24,7 +24,7 @@ docker build -t rockcircle .
 
 You can then run the Docker container with the following command:
 ```bash
-docker run -dp 42069:42069 rockcircle
+docker run -dp 42069:42069 --name rockcircle rockcircle
 ``` 
 
 ## Using GitHub
