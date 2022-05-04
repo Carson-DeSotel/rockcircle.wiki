@@ -4,7 +4,16 @@ This page highlights the installation of any needed software, the deployment of 
 
 ## Development Environment
 
-Lorem ipsum
+### Prerequisites:
+* [Python](https://www.python.org/downloads/)
+* Flask 
+* [Docker](https://docs.docker.com/get-docker/)
+* [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
+To install Flask, you can run the following command from a terminal (assuming you have Python installed already):
+```bash
+pip install flask
+``` 
 
 ## Using GitHub
 
