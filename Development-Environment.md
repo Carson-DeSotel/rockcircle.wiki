@@ -14,7 +14,10 @@ To install Flask, you can run the following command from a terminal (assuming yo
 pip install flask
 ``` 
 
-### Using Docker
+### Optional
+* [DBeaver](https://dbeaver.io/)
+
+## Using Docker
 Docker is the primary deployment tool. By using Docker, we can limit the amount of packages needed to configure and install on your personal machine while also ensuring the project remains portable across different operating systems. 
 
 As of the migration to PostgreSQL, docker-compose is the preferred build tool.
@@ -33,3 +36,8 @@ Both of these commands can be ran together with
 ```bash
 docker compose up --build
 ```
+
+## Using DBeaver
+DBeaver is a tool that can be used to view the database and modify it. It provides another entry point into the database aside from the app itself.
+
+When running the app locally, you can establish a DBeaver connection by setting up another PostgreSQL connection on ```localhost:5432```. This will allow you to view the database. Be sure to update frequently to see any changes.
