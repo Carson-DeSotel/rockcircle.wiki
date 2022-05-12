@@ -9,10 +9,12 @@ This page highlights the installation of any needed software, the deployment of 
 * [Docker](https://docs.docker.com/get-docker/)
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
-To install Flask, you can run the following command from a terminal (assuming you have Python installed already):
+The project contains a ```requirements.txt``` file which details any additional Python libraries needed to run the project. 
+
+Install these libraries with:
 ```bash
-pip install flask
-``` 
+pip install -r requirements.txt
+```
 
 ### Optional
 * [DBeaver](https://dbeaver.io/)
