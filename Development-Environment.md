@@ -34,7 +34,7 @@ You can then run the Docker container with the following command:
 docker compose up
 ``` 
 
-Both of these commands can be ran together with
+Both of these commands can be ran together with the following command:
 ```bash
 docker compose up --build
 ```
