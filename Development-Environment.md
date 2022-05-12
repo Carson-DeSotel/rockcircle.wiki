@@ -1,5 +1,3 @@
-# Development Environment
-
 This page highlights the installation of any needed software, the deployment of local changes, and how changes should be made and integrated with the GitHub workflow.
 
 ## Development Environment
