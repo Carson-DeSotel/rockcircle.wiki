@@ -17,12 +17,19 @@ pip install flask
 ### Using Docker
 Docker is the primary deployment tool. By using Docker, we can limit the amount of packages needed to configure and install on your personal machine while also ensuring the project remains portable across different operating systems. 
 
+As of the migration to PostgreSQL, docker-compose is the preferred build tool.
+
 You can build the Docker image with the following command:
 ```bash
-docker build -t rockcircle .
+docker compose build
 ```
 
 You can then run the Docker container with the following command:
 ```bash
-docker run -dp 42069:42069 --name rockcircle rockcircle
+docker compose up
 ``` 
+
+Both of these commands can be ran together with
+```bash
+docker compose up --build
+```
